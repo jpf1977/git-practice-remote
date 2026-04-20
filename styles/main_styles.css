@@ -1,5 +1,5 @@
 body {
-    background-color: bisque;
+    background-color:gainsboro;
     color: darkred;
 }
 
@@ -9,5 +9,9 @@ footer {
 }
 
 h2 {
-    color: magenta;
+    color:darkgreen
+}
+
+li {
+    color: navy;
 }
